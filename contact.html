@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - FioMUN 2027</title>
+  <meta name="description" content="Contact the FioMUN secretariat about participation, committees, accessibility or practical arrangements.">
+  <meta name="theme-color" content="#12356f">
+  <meta property="og:title" content="Contact Us - FioMUN 2027">
+  <meta property="og:description" content="Contact the FioMUN secretariat about participation, committees, accessibility or practical arrangements.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/school.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <noscript><p class="site-notice">This website needs JavaScript to display the programme and registration links.</p></noscript>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <p id="siteNotice" class="site-notice" role="status" hidden></p>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="FioMUN home">
+        <img src="assets/img/logo-mark.jpg" alt="" width="58" height="46">
+        <span class="brand-copy">
+          <strong>FioMUN</strong>
+          <span>Fioretti College Model United Nations</span>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">FioMUN 2027</a>
+        <a href="about.html">About FioMUN</a>
+        <a href="committees.html">Committees &amp; Topics</a>
+        <a href="programme.html">Programme</a>
+        <a href="contact.html" aria-current="page">Contact Us</a>
+        <a href="registrations.html" class="nav-cta">Registrations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-hero">
+      <div class="container hero-row">
+        <div class="hero-text">
+          <p class="eyebrow" data-bind="contact.hero.kicker"></p>
+          <h1 id="contactTitle" data-bind="contact.hero.title"></h1>
+          <p class="page-intro" data-bind="contact.hero.intro"></p>
+        </div>
+        <div class="hero-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="13" width="54" height="38" rx="4"/><path d="M5 18l27 21 27-21"/></svg></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div>
+          <h2 data-bind="contact.body.title"></h2>
+          <p class="lead-text" data-bind="contact.body.text"></p>
+        </div>
+        <div class="contact-list" id="contactCards"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/img/logo-mark.jpg" alt="" width="80" height="64">
+          <div>
+            <strong>FioMUN</strong>
+            <span>Fioretti College Model United Nations</span>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">FioMUN 2027</a>
+          <a href="about.html">About FioMUN</a>
+          <a href="committees.html">Committees &amp; Topics</a>
+          <a href="programme.html">Programme</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="registrations.html">Registrations</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span data-bind="global.footer.left"></span>
+        <span data-bind="global.footer.right"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/contact.js"></script>
+</body>
+</html>

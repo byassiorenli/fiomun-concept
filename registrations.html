@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrations - FioMUN 2027</title>
+  <meta name="description" content="Register for FioMUN 2027 through the official Google Forms for student officers, individual delegates and schools.">
+  <meta name="theme-color" content="#12356f">
+  <meta property="og:title" content="Registrations - FioMUN 2027">
+  <meta property="og:description" content="Register for FioMUN 2027 through the official Google Forms for student officers, individual delegates and schools.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/school.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <noscript><p class="site-notice">This website needs JavaScript to display the programme and registration links.</p></noscript>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <p id="siteNotice" class="site-notice" role="status" hidden></p>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="FioMUN home">
+        <img src="assets/img/logo-mark.jpg" alt="" width="58" height="46">
+        <span class="brand-copy">
+          <strong>FioMUN</strong>
+          <span>Fioretti College Model United Nations</span>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">FioMUN 2027</a>
+        <a href="about.html">About FioMUN</a>
+        <a href="committees.html">Committees &amp; Topics</a>
+        <a href="programme.html">Programme</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="registrations.html" class="nav-cta" aria-current="page">Registrations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-hero wide">
+      <div class="container hero-row">
+        <div class="hero-text">
+          <p class="eyebrow" data-bind="registrations.hero.kicker"></p>
+          <h1 id="registrationsTitle" data-bind="registrations.hero.title"></h1>
+          <p class="page-intro">Registration is handled through official Google Forms.</p>
+        </div>
+        <div class="hero-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="11" y="9" width="42" height="50" rx="4"/><path d="M23 9V5h18v4M20 27l4 4 8-8M37 28h10M20 45l4 4 8-8M37 46h10"/></svg></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="register-intro">
+          <h2>Join FioMUN 2027</h2>
+          <p>Select the form that matches your registration.</p>
+        </div>
+        <div class="reg-grid" id="registrationLinks" aria-label="Registration forms"></div>
+        <dl class="fee-line" id="feeStrip" hidden></dl>
+        <p class="fine-print">Registrations are initially non-binding. The FioMUN team will confirm the next steps.</p>
+        <p class="fine-print">Registration information is entered in Google Forms, not on this website.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/img/logo-mark.jpg" alt="" width="80" height="64">
+          <div>
+            <strong>FioMUN</strong>
+            <span>Fioretti College Model United Nations</span>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">FioMUN 2027</a>
+          <a href="about.html">About FioMUN</a>
+          <a href="committees.html">Committees &amp; Topics</a>
+          <a href="programme.html">Programme</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="registrations.html">Registrations</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span data-bind="global.footer.left"></span>
+        <span data-bind="global.footer.right"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/registrations.js"></script>
+</body>
+</html>

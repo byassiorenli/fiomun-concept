@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FioMUN 2027 - Fioretti College Model United Nations</title>
+  <meta name="description" content="FioMUN 2027: three days of debate, negotiation and international cooperation at Fioretti College Lisse.">
+  <meta name="theme-color" content="#12356f">
+  <meta property="og:title" content="FioMUN 2027 - Fioretti College Model United Nations">
+  <meta property="og:description" content="FioMUN 2027: three days of debate, negotiation and international cooperation at Fioretti College Lisse.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/school.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <noscript><p class="site-notice">This website needs JavaScript to display the programme and registration links.</p></noscript>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <p id="siteNotice" class="site-notice" role="status" hidden></p>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="FioMUN home">
+        <img src="assets/img/logo-mark.jpg" alt="" width="58" height="46">
+        <span class="brand-copy">
+          <strong>FioMUN</strong>
+          <span>Fioretti College Model United Nations</span>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">FioMUN 2027</a>
+        <a href="about.html">About FioMUN</a>
+        <a href="committees.html">Committees &amp; Topics</a>
+        <a href="programme.html">Programme</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="registrations.html" class="nav-cta">Registrations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="hero" aria-labelledby="homeTitle">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-bind="home.hero.kicker"></p>
+          <h1 id="homeTitle">Diplomacy starts <em>HERE!</em></h1>
+          <p class="hero-lead" data-bind="home.hero.lead"></p>
+          <div class="actions" id="heroActions"></div>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/img/school.jpg" alt="The Fioretti College building in Lisse" width="1800" height="1350">
+      </figure>
+    </section>
+
+    <div class="facts">
+      <div class="container">
+        <dl class="facts-row" id="homeMeta" aria-label="Conference at a glance"></dl>
+      </div>
+    </div>
+
+    <section class="section section-tint" aria-labelledby="summaryTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why FioMUN</p>
+          <h2 id="summaryTitle" data-bind="home.summary.title"></h2>
+        </div>
+        <div class="columns" id="homeSummaryCards"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="glanceTitle">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">The conference</p>
+          <h2 id="glanceTitle">Conference details</h2>
+          <p class="lead">Three days of debate and diplomacy at Fioretti College Lisse.</p>
+          <div class="actions">
+            <a class="button button-primary" href="programme.html">View the programme</a>
+            <a class="button button-outline" href="contact.html">Contact us</a>
+          </div>
+        </div>
+        <dl class="details-list" id="conferenceDetails"></dl>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="committeesTitle">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow" data-bind="home.committees.kicker"></p>
+          <h2 id="committeesTitle" data-bind="home.committees.title"></h2>
+          <p class="lead" data-bind="home.committees.intro"></p>
+          <a class="button button-primary" href="committees.html">All committees</a>
+        </div>
+        <nav class="committee-index" id="committeeChips" aria-label="Committees"></nav>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="ctaTitle">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="ctaTitle">Register for FioMUN 2027</h2>
+          <p>Select the Google Form that matches your registration. Registrations are initially non-binding.</p>
+        </div>
+        <a class="button button-bright" href="registrations.html">Go to registrations</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/img/logo-mark.jpg" alt="" width="80" height="64">
+          <div>
+            <strong>FioMUN</strong>
+            <span>Fioretti College Model United Nations</span>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">FioMUN 2027</a>
+          <a href="about.html">About FioMUN</a>
+          <a href="committees.html">Committees &amp; Topics</a>
+          <a href="programme.html">Programme</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="registrations.html">Registrations</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span data-bind="global.footer.left"></span>
+        <span data-bind="global.footer.right"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/home.js"></script>
+</body>
+</html>

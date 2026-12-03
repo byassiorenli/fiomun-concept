@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Committee - FioMUN 2027</title>
+  <meta name="description" content="Committee overview, topics and study guides for FioMUN 2027.">
+  <meta name="theme-color" content="#12356f">
+  <meta property="og:title" content="Committee - FioMUN 2027">
+  <meta property="og:description" content="Committee overview, topics and study guides for FioMUN 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/school.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <noscript><p class="site-notice">This website needs JavaScript to display the programme and registration links.</p></noscript>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <p id="siteNotice" class="site-notice" role="status" hidden></p>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="FioMUN home">
+        <img src="assets/img/logo-mark.jpg" alt="" width="58" height="46">
+        <span class="brand-copy">
+          <strong>FioMUN</strong>
+          <span>Fioretti College Model United Nations</span>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">FioMUN 2027</a>
+        <a href="about.html">About FioMUN</a>
+        <a href="committees.html" aria-current="page">Committees &amp; Topics</a>
+        <a href="programme.html">Programme</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="registrations.html" class="nav-cta">Registrations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-hero">
+      <div class="container hero-row">
+        <div class="hero-text">
+          <a class="back-link" href="committees.html">&larr; All committees</a>
+          <div class="committee-meta" id="committeeMeta"></div>
+          <h1 id="committeeTitle">Committee</h1>
+          <p class="page-intro" id="committeeDescription" hidden></p>
+        </div>
+        <div class="hero-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 24L32 8l26 16z"/><path d="M15 29v22M26 29v22M38 29v22M49 29v22M9 52h46M6 58h52"/></svg></div>
+      </div>
+    </section>
+
+    <section class="section committee-page" id="committeeContent">
+      <div class="container">
+        <div class="committee-layout">
+          <div>
+            <h2>Topics</h2>
+            <div id="committeeTopics"></div>
+          </div>
+          <div>
+            <h2>Study guides</h2>
+            <div id="committeeGuides"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section missing" id="committeeMissing" hidden>
+      <div class="container">
+        <p>This committee could not be found.</p>
+        <a class="button button-primary" href="committees.html">Back to all committees</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="assets/img/logo-mark.jpg" alt="" width="80" height="64">
+          <div>
+            <strong>FioMUN</strong>
+            <span>Fioretti College Model United Nations</span>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">FioMUN 2027</a>
+          <a href="about.html">About FioMUN</a>
+          <a href="committees.html">Committees &amp; Topics</a>
+          <a href="programme.html">Programme</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="registrations.html">Registrations</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span data-bind="global.footer.left"></span>
+        <span data-bind="global.footer.right"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/committee.js"></script>
+</body>
+</html>
