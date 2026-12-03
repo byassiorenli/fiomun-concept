@@ -1,0 +1,544 @@
+{
+  "cards": {
+    "about_values": [
+      {
+        "label": "Purpose",
+        "text": "FioMUN is designed and organised with students at the centre of the conference.",
+        "title": "Student-led"
+      },
+      {
+        "label": "Access",
+        "text": "Clear preparation materials and accessible committees help first-time delegates participate.",
+        "title": "Beginner friendly"
+      },
+      {
+        "label": "Quality",
+        "text": "Formal debate and good organisation without losing the energy of a school conference.",
+        "title": "Serious and welcoming"
+      }
+    ],
+    "home_summary": [
+      {
+        "label": "1",
+        "text": "Develop public-speaking skills in a structured and supportive setting.",
+        "title": "Debate"
+      },
+      {
+        "label": "2",
+        "text": "Build coalitions, compare interests and work towards practical resolutions.",
+        "title": "Negotiate"
+      },
+      {
+        "label": "3",
+        "text": "Research a country and defend its position with accuracy and respect.",
+        "title": "Represent"
+      }
+    ]
+  },
+  "committees": [
+    {
+      "code": "GA1",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Restricting the accessibility of Lethal Autonomous Weapons Systems (LAWS) globally."
+        },
+        {
+          "title": "- Strengthening regulation on private military and security companies in armed conflict."
+        },
+        {
+          "title": "Plenary topic T.B.A"
+        }
+      ],
+      "level": "Beginner ",
+      "name": "Disarmament and International Security"
+    },
+    {
+      "code": "GA3",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Safeguarding the rights of religious and ethnic minorities facing forced displacement in Southeast Asia\n"
+        },
+        {
+          "title": "- Protecting refugees and asylum seekers amidst increasingly restrictive immigration policies\n"
+        },
+        {
+          "title": "Plenary topic T.B.A"
+        }
+      ],
+      "level": "Beginner",
+      "name": "Social, Humanitarian and Cultural Committee"
+    },
+    {
+      "code": "GA4",
+      "description": "",
+      "issues": [
+        {
+          "title": "- The question of Western Sahara and its competing claims to sovereignty\n"
+        },
+        {
+          "title": "- Ensuring accountability and transparency in United Nations peacekeeping operations\n"
+        },
+        {
+          "title": "Plenary topic T.B.A"
+        }
+      ],
+      "level": "Beginner",
+      "name": "Special Political and Decolonization Committee"
+    },
+    {
+      "code": "ECOSOC",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Bridging the global divide on accessibility of Artificial Intelligence\n"
+        },
+        {
+          "title": "- Mitigating debt dependency and strengthening financial resilience in vulnerable economies"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Beginner ",
+      "name": "Economic and Social Council"
+    },
+    {
+      "code": "SC",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Combatting the usage of sexual violence and forced displacement as tactics of war"
+        },
+        {
+          "title": "- Reassessing the effectiveness of UN-imposed sanctions in maintaining international peace and security"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Advanced ",
+      "name": "Security Council "
+    },
+    {
+      "code": "HRC",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Protecting migrants and asylum seekers from arbitrary detention and unlawful deportation\n"
+        },
+        {
+          "title": "- Safeguarding the human right to privacy amidst the expansion of AI-centered surveillance\n"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Beginner",
+      "name": "Human Rights Council "
+    },
+    {
+      "code": "UNODC",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Combatting the expansion of synthetic drug markets and international trafficking networks\n"
+        },
+        {
+          "title": "- Preventing the recruitment and exploitation of young people by transnational organized crime networks\n"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Intermediate ",
+      "name": "United Nations Office on Drugs and Crime"
+    },
+    {
+      "code": "WHA",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Preventing misinformation regarding health from undermining public trust in vaccines and medical institutions"
+        },
+        {
+          "title": "- Reducing the globally growing prevalence of mental-health disorders through accessible public health systems"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Intermediate ",
+      "name": "World Health Assembly"
+    },
+    {
+      "code": "ASEAN",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Strengthening regulation and regional cooperation against online scam networks and cybercrime\n"
+        },
+        {
+          "title": "- Managing competing claims and regional security and economic tensions in the South China Sea"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Beginner ",
+      "name": "Association of Southeast Asian Nations"
+    },
+    {
+      "code": "CSW",
+      "description": "",
+      "issues": [
+        {
+          "title": "- Addressing Menstrual Stigma and Its Impact on Women’s and Girls’ Participation in Society \n"
+        },
+        {
+          "title": "- Overcoming Social, Legal, and Cultural Barriers to Women’s and Girls’ Education and Autonomy in MENA and Sub-Saharan Africa \n"
+        },
+        {
+          "title": "Third topic T.B.A"
+        }
+      ],
+      "level": "Beginner ",
+      "name": "Commision on the Status of Women "
+    }
+  ],
+  "config": {
+    "conference_date": "9, 10 and 11th of April 2027 ",
+    "conference_fee": "50 euros ",
+    "conference_location": "Fioretti College Lisse",
+    "contact_email": "fiomun@fioretti.nl",
+    "hero_image_url": "",
+    "registration_mode": "open",
+    "site_language": "en",
+    "site_name": "FioMUN",
+    "site_status": "Draft",
+    "site_subtitle": "Fioretti College Model United Nations",
+    "site_year": 2027,
+    "theme_accent": "#6faf3c",
+    "theme_primary": "#12356f"
+  },
+  "contacts": [
+    {
+      "email": "SG.Fiomun@gmail.com or DSG.Fiomun@gmail.com ",
+      "name": "FioMUN Secretariat",
+      "phone": "",
+      "role": "General questions and registrations"
+    },
+    {
+      "email": "info@fioretti.nl",
+      "name": "Fioretti College",
+      "phone": "",
+      "role": "Venue and school information"
+    }
+  ],
+  "details": [
+    {
+      "label": "Date",
+      "value": "9, 10 & 11th of April "
+    },
+    {
+      "label": "Venue",
+      "value": "Fioretti College Lisse, Sportlaan 3, 2161 VA Lisse, Netherlands "
+    },
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Level",
+      "value": "All levels welcome from beginner to expert"
+    },
+    {
+      "label": "Registration Fee",
+      "value": "50 euros per delegate (Student Officers 45 euros)"
+    }
+  ],
+  "menu": [
+    {
+      "label": "FioMUN 2027",
+      "route": "home"
+    },
+    {
+      "label": "About FioMUN",
+      "route": "about"
+    },
+    {
+      "label": "Registrations",
+      "route": "registrations"
+    },
+    {
+      "label": "Contact Us",
+      "route": "contact"
+    }
+  ],
+  "meta": {
+    "cache": "disabled",
+    "contractVersion": 2,
+    "databaseVersion": 2,
+    "generatedAt": "2026-12-02T05:57:44.594Z"
+  },
+  "pages": {
+    "about": {
+      "body": {
+        "text": "FioMUN is a school conference inspired by the work of the United Nations. Delegates research a country, speak in committee and negotiate with other schools. The conference is designed to be accessible to first-time delegates while still offering depth for experienced participants.",
+        "title": "What is FioMUN?"
+      },
+      "hero": {
+        "intro": "Students represent countries, debate global issues and work together on resolutions in English.",
+        "kicker": "About FioMUN",
+        "title": "A welcoming and inaugural Model United Nations conference at Fioretti College Lisse."
+      },
+      "values": {
+        "title": "How we want the conference to feel"
+      }
+    },
+    "contact": {
+      "body": {
+        "text": "The contact cards below are loaded from the 09_CONTACTS tab. Replace the example addresses before publication.",
+        "title": "Get in touch"
+      },
+      "hero": {
+        "intro": "Contact the secretariat about participation, committees, accessibility or practical arrangements.",
+        "kicker": "Contact Us",
+        "title": "Questions about FioMUN?"
+      }
+    },
+    "global": {
+      "footer": {
+        "left": "FioMUN · Fioretti College Lisse",
+        "right": "Model United Nations · 2027"
+      }
+    },
+    "home": {
+      "committees": {
+        "intro": "Committee names, levels and issues are loaded from separate Sheets tables.",
+        "kicker": "Committees",
+        "title": "Different levels, serious topics"
+      },
+      "hero": {
+        "kicker": "Fioretti College · Lisse",
+        "lead": "FioMUN 2027 brings students together for three days of debate, negotiation and international cooperation.",
+        "primary_label": "Register your school",
+        "primary_route": "registrations",
+        "secondary_label": "About FioMUN",
+        "secondary_route": "about",
+        "title": "Diplomacy starts HERE!"
+      },
+      "programme": {
+        "intro": "Subject to change if needed",
+        "kicker": "Conference day",
+        "title": "Programme for all participants "
+      },
+      "summary": {
+        "title": "A focused school conference built around debate, diplomacy and cooperation."
+      }
+    },
+    "registrations": {
+      "closed": {
+        "text": "Please contact the FioMUN secretariat if you want to be placed on the waiting list.",
+        "title": "Registrations are currently closed."
+      },
+      "form": {
+        "intro": "One teacher or delegation leader should complete this form for the whole school.",
+        "note": "Your registration is stored in the linked Google Sheet. Confirmation email is disabled by default.",
+        "submit_label": "Submit registration",
+        "success_text": "Thank you. Save the registration code below. We will contact you with the next steps.",
+        "success_title": "Registration received",
+        "title": "Delegation details"
+      },
+      "hero": {
+        "intro": "Complete the form below. The secretariat will confirm availability and send the next steps.",
+        "kicker": "Registrations",
+        "title": "Register your school delegation."
+      }
+    }
+  },
+  "programme": [
+    {
+      "day": "Friday",
+      "text": "Mandatory for StOff",
+      "time": "08:30-09:00",
+      "title": "First StOff briefing "
+    },
+    {
+      "day": "Thursday",
+      "text": "",
+      "time": "16.00-18.00",
+      "title": "Registration international students and schools "
+    },
+    {
+      "day": "Saturday",
+      "text": "Mandatory for StOff",
+      "time": "08.30-09.00",
+      "title": "StOff briefing "
+    },
+    {
+      "day": "Sunday",
+      "text": "Mandatory for StOff",
+      "time": "09.30-09.45",
+      "title": "StOff briefing "
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "08:30-09:45",
+      "title": "Registration and administration "
+    },
+    {
+      "day": "Saturday",
+      "text": "",
+      "time": "09.00-17.00",
+      "title": "Committees in session "
+    },
+    {
+      "day": "Sunday",
+      "text": "Mandatory for GA StOff",
+      "time": "09.45-10.00",
+      "title": "GA plenary StOff briefing "
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "10:00-10:30",
+      "title": "First timer workshop "
+    },
+    {
+      "day": "Thursday",
+      "text": "",
+      "time": "16.00-18.00",
+      "title": "Housing and hostfamilies "
+    },
+    {
+      "day": "Thursday",
+      "text": "",
+      "time": "18.00-20.00",
+      "title": "StOff dinner "
+    },
+    {
+      "day": "Saturday",
+      "text": "",
+      "time": "09.00-17.00",
+      "title": "Approval panel open "
+    },
+    {
+      "day": "Sunday",
+      "text": "",
+      "time": "10.30-15.30",
+      "title": "GA plenary in session "
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "10:30-11:30",
+      "title": "Opening ceremony "
+    },
+    {
+      "day": "Saturday",
+      "text": "",
+      "time": "10.00-12.30",
+      "title": "MUN-director tour "
+    },
+    {
+      "day": "Sunday",
+      "text": "",
+      "time": "10.30-15.30",
+      "title": "All committees in session "
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "12:00-14:00",
+      "title": "Lunch available "
+    },
+    {
+      "day": "Saturday",
+      "text": "",
+      "time": "12.00-14.00",
+      "title": "Lunch available "
+    },
+    {
+      "day": "Sunday",
+      "text": "",
+      "time": "10.30-14.00",
+      "title": "Approval panel open "
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "12:00-17:00",
+      "title": "Committees in session "
+    },
+    {
+      "day": "Saturday",
+      "text": "Mandatory for StOff",
+      "time": "17.10-17.40",
+      "title": "StOff debriefing "
+    },
+    {
+      "day": "Sunday",
+      "text": "",
+      "time": "12.00-14.00",
+      "title": "Lunch available "
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "12.00-17.00",
+      "title": "Approval panel open"
+    },
+    {
+      "day": "Saturday",
+      "text": "",
+      "time": "19.30-23.30",
+      "title": "FioMUN celebration (doors close at 20.30)"
+    },
+    {
+      "day": "Sunday",
+      "text": "",
+      "time": "14.30-15.00",
+      "title": "MUN-director evalution"
+    },
+    {
+      "day": "Friday",
+      "text": "",
+      "time": "17.00-17.30",
+      "title": "Housing and hostfamilies "
+    },
+    {
+      "day": "Sunday",
+      "text": "",
+      "time": "16.00-17.00",
+      "title": "Closing ceremony "
+    },
+    {
+      "day": "Friday",
+      "text": "Mandatory for StOff",
+      "time": "17.10-17.40",
+      "title": "First StOff debriefing "
+    },
+    {
+      "day": "Sunday",
+      "text": "Mandatory for StOff",
+      "time": "17.10-17.40",
+      "title": "Final StOff debriefing "
+    }
+  ],
+  "registration": {
+    "contactEmail": "fiomun@fioretti.nl",
+    "forms": {
+      "individual": "",
+      "school": "",
+      "staff": ""
+    },
+    "mode": "closed"
+  },
+  "theme": {
+    "accent": "#6faf3c",
+    "primary": "#12356f"
+  }
+}

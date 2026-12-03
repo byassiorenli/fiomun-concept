@@ -1,0 +1,6 @@
+{
+  "_help": "Add study guide PDFs per committee code. Put the PDF in assets/pdf/ and add an entry like the example below under the committee code (SC, GA1, ...). Remove the underscore-keys when you add real guides.",
+  "_example": [
+    { "title": "Study guide: Issue 1", "issue": 1, "file": "assets/pdf/sc-issue-1.pdf", "description": "Background, key questions and further reading" }
+  ]
+}
